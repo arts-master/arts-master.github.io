@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lesson 11 — Microphones and the middle ear receiving vibration | Arts Master</title><style>body{font-family:'Be Vietnam Pro',system-ui,sans-serif;max-width:920px;margin:0 auto;padding:18px;line-height:1.65;color:#1c2b33;background:#fbfaf7}
+@media(prefers-color-scheme:dark){body{background:#101613;color:#eef3ee}.card,.transcript,.quiz{background:#1a2420!important;border-color:#33463a!important}nav a{background:#23402f!important;color:#d9f2e2!important}}
+.card,.transcript,.quiz{border:1px solid #e5e0d5;border-radius:14px;padding:14px;margin:12px 0;background:#fff;overflow:hidden}
+.card img{width:84px;height:84px;object-fit:cover;border-radius:10px;float:left;margin-right:14px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0;align-items:center}nav a{padding:9px 12px;background:#eef3f1;border-radius:999px;text-decoration:none;color:#14532d;min-height:24px}
+audio{width:100%;margin:12px 0}img.cover{width:100%;max-width:420px;border-radius:14px}
+button,select,input{font:inherit;padding:9px 12px;border-radius:999px;border:1px solid #9db8a6;background:#14532d;color:#fff;cursor:pointer}
+input[type=search]{background:#fff;color:#1c2b33;width:100%;box-sizing:border-box}
+.quiz label{display:block;padding:8px;border-radius:10px;cursor:pointer}.done{outline:3px solid #2e7d4f}
+.progress{height:14px;background:#dfe8e0;border-radius:99px;overflow:hidden}.progress i{display:block;height:100%;background:#2e7d4f;width:0}
+textarea{width:100%;box-sizing:border-box;border-radius:12px;padding:10px;font:inherit}</style></head><body id="top"><nav><a href="../../../">Home</a> › <a href="../../">Learn to Sing</a> › <a href="./">Acoustics of Speech and Hearing</a> › <span>Lesson 11</span></nav>
+<h1>Lesson 11 — Microphones and the middle ear receiving vibration</h1><img class="cover" src="covers/ep11.jpg" alt="Lesson 11 cover">
+<p>Vietnamese audio lesson with Minh and Linh. Press play once; with Continuous play on, the next lesson starts automatically.</p>
+<p><label><input type="checkbox" id="cont" checked> Continuous play</label></p>
+<audio controls preload="metadata" data-next="ep12.html" src="https://archive.org/download/openstax-viet-am-hoc-giong-noi-thinh-giac-vi/am-hoc-giong-noi-va-thinh-giac-ep11.mp3"></audio>
+<p><label>Speed <select onchange="document.querySelector('audio').playbackRate=parseFloat(this.value)"><option>0.75</option><option selected>1</option><option>1.25</option><option>1.5</option></select></label>
+<button onclick="done(11,!localStorage.getItem('arts-sing-6551-done11'))">Mark done</button></p><div data-ep="11"><span class="mark"></span></div>
+<p>Lesson structure source: <a href="https://ocw.mit.edu/courses/6-551j-acoustics-of-speech-and-hearing-fall-2004/">MIT OpenCourseWare 6.551J Acoustics of Speech and Hearing (Fall 2004)</a>, CC BY-NC-SA licence, noncommercial use with credit. The Vietnamese content was written originally by topic, not copied verbatim from the lectures.</p>
+<nav><a href="../../../">Home</a><a href="../../">Learn to Sing</a><a href="./">Course index</a><a href="ep10.html">← Previous lesson</a><a href="ep12.html">Next lesson →</a><a href="#top">Back to top ↑</a></nav><script>
+const K='arts-sing-6551-';
+function done(n,v){localStorage.setItem(K+'done'+n,v?'1':'');paint()}
+function paint(){let c=0;document.querySelectorAll('[data-ep]').forEach(e=>{let d=localStorage.getItem(K+'done'+e.dataset.ep);e.classList.toggle('done',!!d);let b=e.querySelector('.mark');if(b)b.textContent=d?(document.documentElement.lang=='vi'?'✓ Đã học':'✓ Done'):(document.documentElement.lang=='vi'?'Đánh dấu đã học':'Mark done');if(d)c++});let p=document.getElementById('prog');if(p){p.style.width=(c/25*100)+'%';document.getElementById('progtxt').textContent=c+'/25'}}
+document.addEventListener('DOMContentLoaded',()=>{paint();let a=document.querySelector('audio');let t=document.getElementById('cont');if(t){t.checked=localStorage.getItem(K+'cont')!='0';t.onchange=()=>localStorage.setItem(K+'cont',t.checked?'1':'0')}if(a){a.addEventListener('ended',()=>{let nx=a.dataset.next;if(nx&&localStorage.getItem(K+'cont')!='0')location.href=nx+'?autoplay=1'});if(new URLSearchParams(location.search).get('autoplay'))a.play().catch(()=>{})}});
+function searchLessons(q){q=q.toLowerCase();document.querySelectorAll('[data-search]').forEach(e=>e.style.display=e.dataset.search.toLowerCase().includes(q)?'':'none')}
+function answer(btn,ok,why){btn.parentElement.querySelector('.why').textContent=(ok?'✓ ':'✗ ')+why}
+</script></body></html>
