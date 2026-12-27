@@ -60,6 +60,25 @@ main{padding:1rem clamp(1rem,4vw,3rem) 3rem}
 .reveal.in{opacity:1;transform:none;transition:opacity .5s,transform .5s}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.card{transition:none}}
 @media(max-width:640px){header nav a{padding:.4rem .7rem}.stats{display:grid;grid-template-columns:1fr 1fr}}
+
+/* link-format fix 2026-12-27 */
+html,body{max-width:100%;overflow-x:hidden}
+main{box-sizing:border-box;width:100%}
+.grid{grid-template-columns:repeat(auto-fill,minmax(min(255px,100%),1fr))}
+.card,.ep{min-width:0;max-width:100%;overflow-wrap:break-word}
+.card img{max-width:100%}
+.pathways .grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.pathways .card{min-width:0;max-width:100%;overflow:hidden}
+.pathways .learn-draw{grid-column:auto}
+.pathways .card p,.pathways .card h3{overflow-wrap:break-word;max-width:100%}
+.learn-draw details{max-width:100%;min-width:0}
+.learn-draw details .grid{grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr))}
+.card a,.ep a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;padding:.65rem 1.1rem;background:#175c3a;color:#fff8ea;text-decoration:none;text-align:center;white-space:normal;overflow-wrap:break-word}
+.card a:hover,.ep a:hover{background:#8f3f1d;color:#ffffff}
+html[data-theme="dark"] .card a,html[data-theme="dark"] .ep a{background:#1f7a4d;color:#ffffff}
+html[data-theme="dark"] .card a:hover,html[data-theme="dark"] .ep a:hover{background:#8f3f1d;color:#ffffff}
+details.collapse>summary{min-height:44px;max-width:100%;flex-wrap:wrap}
+@media(max-width:640px){.pathways .grid{grid-template-columns:minmax(0,1fr)}}
 </style></head><body>
 <header><nav><a href="../">Home</a><a href="#drawing">Vẽ</a><a href="#guitar">Guitar</a><a href="ly-thuyet-am-nhac/">Lý thuyết âm nhạc</a><a href="hoc-hat/">Học Hát</a><a href="nhiep-anh/">Nhiếp ảnh</a><a href="podcast/">Podcast</a><a href="../">English</a></nav><h1>Nghệ Thuật, Lý Thuyết Âm Nhạc, Guitar & Nhiếp Ảnh</h1><p>Thư viện học vẽ, giải phẫu cho họa sĩ, lý thuyết âm nhạc, luyện guitar và nhiếp ảnh — sách, bài học và luyện tập từng bước.</p><input id="q" placeholder="Tìm sách…"><button id="themeToggle" type="button">Dark</button><div class="stats"><div class="stat"><b data-count="62">62</b>Sách vẽ</div><div class="stat"><b data-count="27">27</b>Sách guitar</div><div class="stat"><b data-count="162">162</b>Bài học &amp; video hát</div><div class="stat"><b data-count="4">4</b>Lộ trình học</div></div><p><a href="hoc-ve/">Học Vẽ Mỗi Ngày — podcast</a> · <a href="hoc-dan/">Học Đàn Mỗi Ngày — podcast</a> · <a href="ly-thuyet-am-nhac/">Lý Thuyết Âm Nhạc — 2 khóa video</a> · <a href="nhiep-anh/">Nhiếp Ảnh — bài học video</a></p></header>
 <main><section class="pathways"><h2>Lộ trình học</h2><div class="grid">
